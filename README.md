@@ -4,6 +4,8 @@
 
 Welcome to my portfolio! I'm Srtaffy, a Minecraft developer specializing in custom plugins, server configuration and network development.
 
+My goal is to create engaging, optimized and customizable Minecraft experiences through professional development and creative gameplay systems.
+
 ## 🚀 Services
 
 - Custom Paper & Spigot plugin development.
@@ -15,7 +17,27 @@ Welcome to my portfolio! I'm Srtaffy, a Minecraft developer specializing in cust
 - Server optimization and maintenance.
 - Bug fixing and troubleshooting.
 
-## 📂 Featured Projects
+## 💼 Development Experience
+
+Throughout my journey as a Minecraft developer, I have worked on personal projects and contributed to other Minecraft communities as a developer.
+
+### Personal Projects
+
+| Project | Role |
+|---------|------|
+| SocietyCraft | Developer |
+| ArcheryCraft | Developer |
+
+### Server Contributions
+
+| Server | Role |
+|--------|------|
+| Minefores | Developer |
+| FreshCraft | Developer |
+
+These projects are part of my practical experience in Minecraft server development and have helped me expand my technical knowledge and development skills.
+
+## 📂 Featured Plugins
 
 ### TFreeze
 
@@ -33,6 +55,7 @@ An advanced contract system designed to improve player engagement through:
 - Rewards and progression systems.
 - Contract points.
 - Administrative editor.
+- Customizable gameplay experience.
 
 [View on SpigotMC](https://www.spigotmc.org/resources/tcontracts-daily-weekly-contracts.141014/)
 
@@ -43,11 +66,22 @@ An advanced contract system designed to improve player engagement through:
 ![Spigot](https://img.shields.io/badge/Spigot-ED2727?style=for-the-badge)
 ![Minecraft](https://img.shields.io/badge/Minecraft-171717?style=for-the-badge)
 
+## 🎯 My Approach
+
+- Clean and maintainable development.
+- Performance-focused solutions.
+- Customizable and scalable systems.
+- Clear communication.
+- Attention to detail.
+- Solutions tailored to each project.
+
 ## 🤝 Work With Me
 
-Looking for a custom plugin or a complete Minecraft server?
+Looking for a custom plugin, a unique gameplay system or a complete Minecraft network?
 
-Feel free to contact me to discuss your project, requirements, budget and development goals.
+Whether you're starting a new server or improving an existing one, I can help turn your ideas into reality.
+
+I'm open to freelance projects, custom development commissions and long-term collaborations.
 
 ## 📬 Contact
 
@@ -58,8 +92,8 @@ Feel free to contact me to discuss your project, requirements, budget and develo
 ---
 
 <p align="center">
-  <b>TFreeze Developer</b><br>
-  Turning Minecraft ideas into reality.
+  <b>TFREEZE DEVELOPER</b><br>
+  Building unique Minecraft experiences.
 </p>
 
 <p align="center">
